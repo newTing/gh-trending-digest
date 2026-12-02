@@ -7196,5 +7196,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1478103803,
+        "full_name": "Wangdev0/ebti",
+        "html_url": "https://github.com/Wangdev0/ebti",
+        "stars": 1160,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1477246405,
+        "full_name": "EchoStretch/kstuff-ng",
+        "html_url": "https://github.com/EchoStretch/kstuff-ng",
+        "stars": 962,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1479234983,
+        "full_name": "paipiange/uncensored-nsfw-ai-zh",
+        "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "stars": 796,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1476982138,
+        "full_name": "wespreadjam/openaeo",
+        "html_url": "https://github.com/wespreadjam/openaeo",
+        "stars": 757,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1477542128,
+        "full_name": "antfu/img-auto-parallax",
+        "html_url": "https://github.com/antfu/img-auto-parallax",
+        "stars": 747,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1480450111,
+        "full_name": "mxhm11cr/WSM",
+        "html_url": "https://github.com/mxhm11cr/WSM",
+        "stars": 671,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1478410117,
+        "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
+        "html_url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+        "stars": 653,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1477388943,
+        "full_name": "finiteloop/truss",
+        "html_url": "https://github.com/finiteloop/truss",
+        "stars": 555,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1476749632,
+        "full_name": "mocasus/unprompted",
+        "html_url": "https://github.com/mocasus/unprompted",
+        "stars": 527,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1477218657,
+        "full_name": "statorwander4815/reaper-daw",
+        "html_url": "https://github.com/statorwander4815/reaper-daw",
+        "stars": 519,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
