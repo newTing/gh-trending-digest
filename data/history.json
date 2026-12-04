@@ -7283,5 +7283,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1481116531,
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "stars": 5226,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1481287807,
+        "full_name": "luka0x12/Lyra",
+        "html_url": "https://github.com/luka0x12/Lyra",
+        "stars": 615,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1481388614,
+        "full_name": "Kenzamn/lily",
+        "html_url": "https://github.com/Kenzamn/lily",
+        "stars": 405,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1481773725,
+        "full_name": "MiniMax-AI/MiniMax-M4",
+        "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "stars": 400,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1482074563,
+        "full_name": "GTA-VI-Port-Download/.github",
+        "html_url": "https://github.com/GTA-VI-Port-Download/.github",
+        "stars": 397,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1482299968,
+        "full_name": "RX-003/g1-multiline-research",
+        "html_url": "https://github.com/RX-003/g1-multiline-research",
+        "stars": 397,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1479839785,
+        "full_name": "SandBar-developer/VIctory-SandBar",
+        "html_url": "https://github.com/SandBar-developer/VIctory-SandBar",
+        "stars": 332,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1480095863,
+        "full_name": "matheusmongarde/zapflow",
+        "html_url": "https://github.com/matheusmongarde/zapflow",
+        "stars": 321,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1478683979,
+        "full_name": "theNetworkChuck/the-burrow",
+        "html_url": "https://github.com/theNetworkChuck/the-burrow",
+        "stars": 253,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1479144398,
+        "full_name": "RyouDYFZ/RecognizeMe",
+        "html_url": "https://github.com/RyouDYFZ/RecognizeMe",
+        "stars": 221,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
