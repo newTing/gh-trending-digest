@@ -7370,5 +7370,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1482049523,
+        "full_name": "sarvarbekabdupattoyev/dictator-win",
+        "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "stars": 754,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1483645702,
+        "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+        "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "stars": 505,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1483664307,
+        "full_name": "okimesem1983/blender-ai-mcp-addon",
+        "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "stars": 501,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1481107156,
+        "full_name": "VRonGitHub/RustCord",
+        "html_url": "https://github.com/VRonGitHub/RustCord",
+        "stars": 492,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1483184272,
+        "full_name": "DimitriFourny/vibeOS",
+        "html_url": "https://github.com/DimitriFourny/vibeOS",
+        "stars": 401,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484358296,
+        "full_name": "naziraseraezra/Gta6-port",
+        "html_url": "https://github.com/naziraseraezra/Gta6-port",
+        "stars": 320,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1482853152,
+        "full_name": "xikhar/pixelcore",
+        "html_url": "https://github.com/xikhar/pixelcore",
+        "stars": 310,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1480781204,
+        "full_name": "huladabang/luci-theme-maofan",
+        "html_url": "https://github.com/huladabang/luci-theme-maofan",
+        "stars": 289,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1482693298,
+        "full_name": "user-4401/warren-buffett-archive",
+        "html_url": "https://github.com/user-4401/warren-buffett-archive",
+        "stars": 218,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1481145363,
+        "full_name": "pihedy/laravel-cobol",
+        "html_url": "https://github.com/pihedy/laravel-cobol",
+        "stars": 217,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
