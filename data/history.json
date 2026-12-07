@@ -7544,5 +7544,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1485412935,
+        "full_name": "HKUDS/Game-Anything",
+        "html_url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 1374,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485318130,
+        "full_name": "atomsprout/vphone-windows",
+        "html_url": "https://github.com/atomsprout/vphone-windows",
+        "stars": 718,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484365786,
+        "full_name": "MiniMax-AI/MFlashKV",
+        "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+        "stars": 643,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1483386487,
+        "full_name": "datawhalechina/how-agentic",
+        "html_url": "https://github.com/datawhalechina/how-agentic",
+        "stars": 625,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484841136,
+        "full_name": "PIE-xu/WCDuoGlass",
+        "html_url": "https://github.com/PIE-xu/WCDuoGlass",
+        "stars": 402,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484701049,
+        "full_name": "suyash-singh101/fast-dpdfnet",
+        "html_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+        "stars": 280,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484917399,
+        "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+        "html_url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+        "stars": 235,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1482970852,
+        "full_name": "lucasapolinarioo/instafast-plus",
+        "html_url": "https://github.com/lucasapolinarioo/instafast-plus",
+        "stars": 233,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1484321849,
+        "full_name": "nazribenla/jastxmarket",
+        "html_url": "https://github.com/nazribenla/jastxmarket",
+        "stars": 220,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1483726432,
+        "full_name": "avenoxai/hook-kutuphanesi",
+        "html_url": "https://github.com/avenoxai/hook-kutuphanesi",
+        "stars": 219,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
