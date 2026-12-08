@@ -7631,5 +7631,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1486665636,
+        "full_name": "sai2fast/zword",
+        "html_url": "https://github.com/sai2fast/zword",
+        "stars": 802,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486392858,
+        "full_name": "liebridunin1973/meshmuse",
+        "html_url": "https://github.com/liebridunin1973/meshmuse",
+        "stars": 684,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1487029964,
+        "full_name": "shengshu-ai/Vidu-S3",
+        "html_url": "https://github.com/shengshu-ai/Vidu-S3",
+        "stars": 586,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486936754,
+        "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+        "html_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+        "stars": 541,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486927322,
+        "full_name": "peroroti1973/biomewright",
+        "html_url": "https://github.com/peroroti1973/biomewright",
+        "stars": 537,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486971681,
+        "full_name": "righrasliastif1987/quadsmith",
+        "html_url": "https://github.com/righrasliastif1987/quadsmith",
+        "stars": 531,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486935620,
+        "full_name": "bigedpauprof1983/commonvault",
+        "html_url": "https://github.com/bigedpauprof1983/commonvault",
+        "stars": 531,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486676930,
+        "full_name": "endpoint527/cs2-external-cheat",
+        "html_url": "https://github.com/endpoint527/cs2-external-cheat",
+        "stars": 503,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485631459,
+        "full_name": "QwinkleTee/fastsh",
+        "html_url": "https://github.com/QwinkleTee/fastsh",
+        "stars": 479,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486073433,
+        "full_name": "bruceblay/materia-ui",
+        "html_url": "https://github.com/bruceblay/materia-ui",
+        "stars": 421,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
