@@ -7718,5 +7718,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1488329923,
+        "full_name": "RitOnchain/awesome-claude-trading",
+        "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "stars": 2435,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485453993,
+        "full_name": "Aditya1404Sal/wasmdroid",
+        "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
+        "stars": 785,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1489002418,
+        "full_name": "bunnymarcus/nano-banana-3-api",
+        "html_url": "https://github.com/bunnymarcus/nano-banana-3-api",
+        "stars": 777,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1487695960,
+        "full_name": "DominikScholz/walzer",
+        "html_url": "https://github.com/DominikScholz/walzer",
+        "stars": 547,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485575531,
+        "full_name": "huami1314/WCLab",
+        "html_url": "https://github.com/huami1314/WCLab",
+        "stars": 448,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486369932,
+        "full_name": "VoiceStudio-Labs/VoiceStudio",
+        "html_url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+        "stars": 431,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1487081442,
+        "full_name": "LoreanXavier/WinCompositorGuard",
+        "html_url": "https://github.com/LoreanXavier/WinCompositorGuard",
+        "stars": 409,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485296570,
+        "full_name": "traumzip/Ounce2NX",
+        "html_url": "https://github.com/traumzip/Ounce2NX",
+        "stars": 402,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1488346047,
+        "full_name": "erkamyaman/sleepytoken",
+        "html_url": "https://github.com/erkamyaman/sleepytoken",
+        "stars": 388,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1485816628,
+        "full_name": "mocasus/relay-hub",
+        "html_url": "https://github.com/mocasus/relay-hub",
+        "stars": 341,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
