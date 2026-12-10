@@ -7805,5 +7805,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1489890511,
+        "full_name": "tiann/iDroid",
+        "html_url": "https://github.com/tiann/iDroid",
+        "stars": 3895,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1490501084,
+        "full_name": "51bodila/quant-trading-math",
+        "html_url": "https://github.com/51bodila/quant-trading-math",
+        "stars": 2243,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1489850156,
+        "full_name": "Misakago/langcore-live2d-studio",
+        "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 1283,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1489654190,
+        "full_name": "facebookresearch/universal-brain",
+        "html_url": "https://github.com/facebookresearch/universal-brain",
+        "stars": 961,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1488556006,
+        "full_name": "QwenLM/Qwen-SVG",
+        "html_url": "https://github.com/QwenLM/Qwen-SVG",
+        "stars": 632,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1488401333,
+        "full_name": "weightspacelabs/theta",
+        "html_url": "https://github.com/weightspacelabs/theta",
+        "stars": 581,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1490162767,
+        "full_name": "maobao-ai/banana3-25d-parallax",
+        "html_url": "https://github.com/maobao-ai/banana3-25d-parallax",
+        "stars": 388,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486688590,
+        "full_name": "10291124jcjc-dotcom/guiji-wedding-mv",
+        "html_url": "https://github.com/10291124jcjc-dotcom/guiji-wedding-mv",
+        "stars": 384,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1486998043,
+        "full_name": "wrong-nebula/tinyNeDO",
+        "html_url": "https://github.com/wrong-nebula/tinyNeDO",
+        "stars": 327,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1489033976,
+        "full_name": "larpcity/larpcity-neo",
+        "html_url": "https://github.com/larpcity/larpcity-neo",
+        "stars": 326,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
