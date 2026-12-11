@@ -7892,5 +7892,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1491559010,
+        "full_name": "51bodila/all-uncensored-ai",
+        "html_url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 4005,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1488390077,
+        "full_name": "anshpay/simbox",
+        "html_url": "https://github.com/anshpay/simbox",
+        "stars": 1586,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491482026,
+        "full_name": "RitOnchain/awesome-free-ai-apis",
+        "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+        "stars": 1511,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491626650,
+        "full_name": "anomalyco/tear",
+        "html_url": "https://github.com/anomalyco/tear",
+        "stars": 1356,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1490508481,
+        "full_name": "warpdotdev/open-factory-spec",
+        "html_url": "https://github.com/warpdotdev/open-factory-spec",
+        "stars": 505,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977654,
+        "full_name": "ampdonortrolley/antimicrox-Enhanced",
+        "html_url": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+        "stars": 477,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977664,
+        "full_name": "Archmorattle/ExplorerPatcher-Enhanced",
+        "html_url": "https://github.com/Archmorattle/ExplorerPatcher-Enhanced",
+        "stars": 476,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977655,
+        "full_name": "ActivistHide/BorderlessGaming-Enhanced",
+        "html_url": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+        "stars": 475,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977658,
+        "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
+        "html_url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+        "stars": 474,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977672,
+        "full_name": "Archivelyafill/ludusavi-Enhanced",
+        "html_url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+        "stars": 472,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
