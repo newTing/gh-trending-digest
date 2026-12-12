@@ -7979,5 +7979,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1492447650,
+        "full_name": "CustodianSpire/Lossless-Scaling-2026",
+        "html_url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+        "stars": 1015,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1492178819,
+        "full_name": "ACE-Music/ACE-Music-V1-Flash",
+        "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "stars": 963,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493205784,
+        "full_name": "51bodila/awesome-chatgpt-trading",
+        "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "stars": 677,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493371032,
+        "full_name": "anomalyco/blood",
+        "html_url": "https://github.com/anomalyco/blood",
+        "stars": 676,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1490551785,
+        "full_name": "Jaksenc/icon-design",
+        "html_url": "https://github.com/Jaksenc/icon-design",
+        "stars": 557,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977675,
+        "full_name": "AdmiralForum50/QuickLook-Enhanced",
+        "html_url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+        "stars": 471,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977679,
+        "full_name": "agentassistantrouter/r2modman-Enhanced",
+        "html_url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+        "stars": 470,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977683,
+        "full_name": "AreaScreenSteal/Optimizer-Enhanced",
+        "html_url": "https://github.com/AreaScreenSteal/Optimizer-Enhanced",
+        "stars": 468,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977688,
+        "full_name": "AlchemistModify/Sparrow-Wallet-Enhanced",
+        "html_url": "https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced",
+        "stars": 466,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491977695,
+        "full_name": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+        "html_url": "https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced",
+        "stars": 465,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
