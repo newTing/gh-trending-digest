@@ -8066,5 +8066,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1492916537,
+        "full_name": "petergpt/cpp-3d-styles",
+        "html_url": "https://github.com/petergpt/cpp-3d-styles",
+        "stars": 932,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493270971,
+        "full_name": "ShintoKosei/Opusetta",
+        "html_url": "https://github.com/ShintoKosei/Opusetta",
+        "stars": 652,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493468849,
+        "full_name": "hejingzhouai/geminidock",
+        "html_url": "https://github.com/hejingzhouai/geminidock",
+        "stars": 647,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493835409,
+        "full_name": "huami1314/Facet",
+        "html_url": "https://github.com/huami1314/Facet",
+        "stars": 582,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491065997,
+        "full_name": "seek0999v2/Polaris",
+        "html_url": "https://github.com/seek0999v2/Polaris",
+        "stars": 569,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493178280,
+        "full_name": "lostfnm/hotd0g",
+        "html_url": "https://github.com/lostfnm/hotd0g",
+        "stars": 464,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1491360770,
+        "full_name": "openface-ai/openface",
+        "html_url": "https://github.com/openface-ai/openface",
+        "stars": 391,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494194672,
+        "full_name": "lovisdotio/cloud-lab",
+        "html_url": "https://github.com/lovisdotio/cloud-lab",
+        "stars": 363,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1492318696,
+        "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+        "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+        "stars": 347,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493138821,
+        "full_name": "matedor159/almacen-mvp",
+        "html_url": "https://github.com/matedor159/almacen-mvp",
+        "stars": 344,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
