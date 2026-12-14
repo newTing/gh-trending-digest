@@ -8153,5 +8153,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1496333395,
+        "full_name": "philschmidd/veyra-wallet",
+        "html_url": "https://github.com/philschmidd/veyra-wallet",
+        "stars": 755,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493660300,
+        "full_name": "zhenbai123/GPT-code-video-skills",
+        "html_url": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "stars": 632,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494579297,
+        "full_name": "cayden970207/nb3-pixel-character-craft",
+        "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+        "stars": 557,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493860624,
+        "full_name": "Exploit-Garbage/Plumb",
+        "html_url": "https://github.com/Exploit-Garbage/Plumb",
+        "stars": 536,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493713699,
+        "full_name": "xsser/agx",
+        "html_url": "https://github.com/xsser/agx",
+        "stars": 488,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493158862,
+        "full_name": "SamG-Coder/ProcThreeTree",
+        "html_url": "https://github.com/SamG-Coder/ProcThreeTree",
+        "stars": 483,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493426783,
+        "full_name": "Dgkncn/antigravity-breakarmor",
+        "html_url": "https://github.com/Dgkncn/antigravity-breakarmor",
+        "stars": 453,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1492224522,
+        "full_name": "Intelfy-Co/virality-skills",
+        "html_url": "https://github.com/Intelfy-Co/virality-skills",
+        "stars": 376,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494762721,
+        "full_name": "Lunarion31/Sweep",
+        "html_url": "https://github.com/Lunarion31/Sweep",
+        "stars": 350,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493057936,
+        "full_name": "portable-markdown/pmd-rs",
+        "html_url": "https://github.com/portable-markdown/pmd-rs",
+        "stars": 318,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
