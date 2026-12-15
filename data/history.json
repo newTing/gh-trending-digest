@@ -8240,5 +8240,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1497050842,
+        "full_name": "walidboulanouar/freefall",
+        "html_url": "https://github.com/walidboulanouar/freefall",
+        "stars": 5269,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1496974666,
+        "full_name": "saadkamal/opensky",
+        "html_url": "https://github.com/saadkamal/opensky",
+        "stars": 729,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1495597443,
+        "full_name": "bharinosha/portfolio-analysis",
+        "html_url": "https://github.com/bharinosha/portfolio-analysis",
+        "stars": 483,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1495844566,
+        "full_name": "ds-kimi/keytremor",
+        "html_url": "https://github.com/ds-kimi/keytremor",
+        "stars": 467,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1496311588,
+        "full_name": "vanwayplus/open_solved_jepa",
+        "html_url": "https://github.com/vanwayplus/open_solved_jepa",
+        "stars": 466,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1497081023,
+        "full_name": "IdentityCop/car-negotiation-skill",
+        "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
+        "stars": 429,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1496188667,
+        "full_name": "RitOnchain/awesome-free-fable",
+        "html_url": "https://github.com/RitOnchain/awesome-free-fable",
+        "stars": 404,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1493413738,
+        "full_name": "flowith-ai/awesome-gpt-6.3-astra",
+        "html_url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+        "stars": 360,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494241464,
+        "full_name": "z1k1z/school-widget",
+        "html_url": "https://github.com/z1k1z/school-widget",
+        "stars": 340,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494133523,
+        "full_name": "11charts/11charts-app",
+        "html_url": "https://github.com/11charts/11charts-app",
+        "stars": 333,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
