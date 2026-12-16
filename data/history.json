@@ -8327,5 +8327,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1497409915,
+        "full_name": "icodehq/icode-dive",
+        "html_url": "https://github.com/icodehq/icode-dive",
+        "stars": 468,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1497743556,
+        "full_name": "geohot0199/JEPA",
+        "html_url": "https://github.com/geohot0199/JEPA",
+        "stars": 421,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1497007252,
+        "full_name": "joranemla/hotd0g-files",
+        "html_url": "https://github.com/joranemla/hotd0g-files",
+        "stars": 313,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494823380,
+        "full_name": "sahenjp/RustXNG",
+        "html_url": "https://github.com/sahenjp/RustXNG",
+        "stars": 299,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1494997683,
+        "full_name": "yrlmz14/MacOS-on-Raspberry-Pi",
+        "html_url": "https://github.com/yrlmz14/MacOS-on-Raspberry-Pi",
+        "stars": 297,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1496504004,
+        "full_name": "budongdaimadejilao/BandPilot",
+        "html_url": "https://github.com/budongdaimadejilao/BandPilot",
+        "stars": 296,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1495728741,
+        "full_name": "ardov/lumos-ar",
+        "html_url": "https://github.com/ardov/lumos-ar",
+        "stars": 291,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1495115628,
+        "full_name": "thita-ai/take-home-assignments",
+        "html_url": "https://github.com/thita-ai/take-home-assignments",
+        "stars": 285,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1496392022,
+        "full_name": "BraDeep-AI/AI-HotStuff",
+        "html_url": "https://github.com/BraDeep-AI/AI-HotStuff",
+        "stars": 281,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1495055904,
+        "full_name": "FONSmartChain/fsc-signet",
+        "html_url": "https://github.com/FONSmartChain/fsc-signet",
+        "stars": 270,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
