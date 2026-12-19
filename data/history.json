@@ -8501,5 +8501,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1500835946,
+        "full_name": "anthropics/rattle",
+        "html_url": "https://github.com/anthropics/rattle",
+        "stars": 11817,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1500399727,
+        "full_name": "jonathanmuller/NoModem",
+        "html_url": "https://github.com/jonathanmuller/NoModem",
+        "stars": 2899,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1501017030,
+        "full_name": "51bodila/101-percent-of-astra-6.3",
+        "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+        "stars": 1078,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1502267087,
+        "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "html_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+        "stars": 960,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1498891528,
+        "full_name": "yushu-ing/MacOverseas",
+        "html_url": "https://github.com/yushu-ing/MacOverseas",
+        "stars": 907,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1499845223,
+        "full_name": "xzx34/PaperDraw",
+        "html_url": "https://github.com/xzx34/PaperDraw",
+        "stars": 896,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1500150563,
+        "full_name": "web-casa/divemakeup",
+        "html_url": "https://github.com/web-casa/divemakeup",
+        "stars": 820,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1498974460,
+        "full_name": "huizhi-ai/AI-IAM",
+        "html_url": "https://github.com/huizhi-ai/AI-IAM",
+        "stars": 783,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1500215143,
+        "full_name": "jd-opensource/AnyDive",
+        "html_url": "https://github.com/jd-opensource/AnyDive",
+        "stars": 641,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1499377149,
+        "full_name": "xuliang2024/lowb",
+        "html_url": "https://github.com/xuliang2024/lowb",
+        "stars": 575,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
