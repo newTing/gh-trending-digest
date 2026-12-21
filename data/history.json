@@ -8675,5 +8675,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1503435991,
+        "full_name": "tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "stars": 1529,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503702522,
+        "full_name": "Sudhendra/pretrain-index",
+        "html_url": "https://github.com/Sudhendra/pretrain-index",
+        "stars": 1236,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503565304,
+        "full_name": "RitOnchain/opentick",
+        "html_url": "https://github.com/RitOnchain/opentick",
+        "stars": 1085,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503632356,
+        "full_name": "soci-art/3uFPSync-iOS",
+        "html_url": "https://github.com/soci-art/3uFPSync-iOS",
+        "stars": 742,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504282385,
+        "full_name": "LEXUGE/robotic",
+        "html_url": "https://github.com/LEXUGE/robotic",
+        "stars": 710,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503753237,
+        "full_name": "LossIess-Scaling-Download-Port/.github",
+        "html_url": "https://github.com/LossIess-Scaling-Download-Port/.github",
+        "stars": 424,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1501907226,
+        "full_name": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+        "html_url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+        "stars": 418,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1502506370,
+        "full_name": "yyexee/nasdaq",
+        "html_url": "https://github.com/yyexee/nasdaq",
+        "stars": 395,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1502506696,
+        "full_name": "bharinosha/stock-market",
+        "html_url": "https://github.com/bharinosha/stock-market",
+        "stars": 395,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1502507004,
+        "full_name": "binkljinokef/tesla-stock",
+        "html_url": "https://github.com/binkljinokef/tesla-stock",
+        "stars": 395,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
