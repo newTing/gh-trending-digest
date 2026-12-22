@@ -8762,5 +8762,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1505450793,
+        "full_name": "whstudio123/ChipCell",
+        "html_url": "https://github.com/whstudio123/ChipCell",
+        "stars": 751,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1505220364,
+        "full_name": "21ar/open-ui",
+        "html_url": "https://github.com/21ar/open-ui",
+        "stars": 604,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504593201,
+        "full_name": "qybaihe/skyphone",
+        "html_url": "https://github.com/qybaihe/skyphone",
+        "stars": 530,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504807038,
+        "full_name": "cicinauramaya/NemesIIS-Mitigation",
+        "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+        "stars": 435,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503145882,
+        "full_name": "andrianapoplavskaya923-arch/ai-video-training",
+        "html_url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training",
+        "stars": 370,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1503467925,
+        "full_name": "3merillon/mote",
+        "html_url": "https://github.com/3merillon/mote",
+        "stars": 349,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504323923,
+        "full_name": "codejunkie99/zerochrome",
+        "html_url": "https://github.com/codejunkie99/zerochrome",
+        "stars": 333,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504508541,
+        "full_name": "math-fournity/jailbreaks",
+        "html_url": "https://github.com/math-fournity/jailbreaks",
+        "stars": 332,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506191461,
+        "full_name": "Destroyerterbarn/PClabs",
+        "html_url": "https://github.com/Destroyerterbarn/PClabs",
+        "stars": 272,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1502932759,
+        "full_name": "tt-a1i/html-canvas",
+        "html_url": "https://github.com/tt-a1i/html-canvas",
+        "stars": 255,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
