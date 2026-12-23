@@ -8849,5 +8849,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1507921837,
+        "full_name": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+        "html_url": "https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+        "stars": 514,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506082245,
+        "full_name": "forwardartisantell/Polling-Pulse",
+        "html_url": "https://github.com/forwardartisantell/Polling-Pulse",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507938366,
+        "full_name": "RamCarrierHelix/Lumafly-Lantern",
+        "html_url": "https://github.com/RamCarrierHelix/Lumafly-Lantern",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507940603,
+        "full_name": "Radianceunderspade/Converseen-Prism",
+        "html_url": "https://github.com/Radianceunderspade/Converseen-Prism",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507931167,
+        "full_name": "Rayuifortress/Stardrop-Enhanced",
+        "html_url": "https://github.com/Rayuifortress/Stardrop-Enhanced",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507928838,
+        "full_name": "RealmObelisk/AQUA-Studio",
+        "html_url": "https://github.com/RealmObelisk/AQUA-Studio",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507935809,
+        "full_name": "RapidLordVestibule/SatisfactoryModManager-Foundry",
+        "html_url": "https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506082222,
+        "full_name": "GiverDiscriminate/BG3ModManager-Chronicle",
+        "html_url": "https://github.com/GiverDiscriminate/BG3ModManager-Chronicle",
+        "stars": 513,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1504983209,
+        "full_name": "taehnkim/webxtract",
+        "html_url": "https://github.com/taehnkim/webxtract",
+        "stars": 458,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1505568610,
+        "full_name": "madriztra/Madify",
+        "html_url": "https://github.com/madriztra/Madify",
+        "stars": 439,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
