@@ -8936,5 +8936,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1509043288,
+        "full_name": "southforemancrack/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+        "stars": 729,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508287736,
+        "full_name": "houlong-xiong/Harmonic-Reasoning",
+        "html_url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+        "stars": 547,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507809973,
+        "full_name": "context-dot-dev/slopsans",
+        "html_url": "https://github.com/context-dot-dev/slopsans",
+        "stars": 494,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507858237,
+        "full_name": "erfanzar/inferrax",
+        "html_url": "https://github.com/erfanzar/inferrax",
+        "stars": 462,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1505624592,
+        "full_name": "ktiays/UiUi",
+        "html_url": "https://github.com/ktiays/UiUi",
+        "stars": 448,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506196566,
+        "full_name": "adhikary97/RingScope",
+        "html_url": "https://github.com/adhikary97/RingScope",
+        "stars": 440,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507757645,
+        "full_name": "Reukix/Reloc2",
+        "html_url": "https://github.com/Reukix/Reloc2",
+        "stars": 399,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507810102,
+        "full_name": "1kleos1/Last-Drop",
+        "html_url": "https://github.com/1kleos1/Last-Drop",
+        "stars": 383,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1507245078,
+        "full_name": "taylorotwell/tables",
+        "html_url": "https://github.com/taylorotwell/tables",
+        "stars": 343,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508212837,
+        "full_name": "owencherry/CVE-2026-142748-Defender",
+        "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+        "stars": 341,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
