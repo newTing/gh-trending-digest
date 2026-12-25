@@ -9023,5 +9023,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1510069953,
+        "full_name": "yetone/alma",
+        "html_url": "https://github.com/yetone/alma",
+        "stars": 2744,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1509831685,
+        "full_name": "cvhris144/uncensored-ai-photo-video-generators",
+        "html_url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+        "stars": 2207,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506879373,
+        "full_name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+        "html_url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+        "stars": 1289,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506359328,
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "stars": 1173,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1509446859,
+        "full_name": "adaptyteam/paywall-expert",
+        "html_url": "https://github.com/adaptyteam/paywall-expert",
+        "stars": 1145,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1510071076,
+        "full_name": "farmerjiang/Cyber-Museum-Zihan-Meng",
+        "html_url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+        "stars": 1105,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508306439,
+        "full_name": "imetn/homelab-os",
+        "html_url": "https://github.com/imetn/homelab-os",
+        "stars": 606,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1509303712,
+        "full_name": "zeeekh35k/deepseek-pojia",
+        "html_url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "stars": 552,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1510512289,
+        "full_name": "graphviceroymodify/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+        "stars": 497,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1506789433,
+        "full_name": "ConnorAILaurent/PawMuse",
+        "html_url": "https://github.com/ConnorAILaurent/PawMuse",
+        "stars": 468,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
