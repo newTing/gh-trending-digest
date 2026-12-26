@@ -9110,5 +9110,92 @@
         "reason": "Star排名自动入选（AI未评分）"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1510691550,
+        "full_name": "fursonek/smooth",
+        "html_url": "https://github.com/fursonek/smooth",
+        "stars": 3594,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1510826636,
+        "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+        "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "stars": 959,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1511861985,
+        "full_name": "anomalyco/bloodshot",
+        "html_url": "https://github.com/anomalyco/bloodshot",
+        "stars": 861,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508604490,
+        "full_name": "cihataykas/talktofit-3d-exercises",
+        "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "stars": 781,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1511877451,
+        "full_name": "context-dot-dev/blood-browser",
+        "html_url": "https://github.com/context-dot-dev/blood-browser",
+        "stars": 688,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508276572,
+        "full_name": "zidhuship/silvex",
+        "html_url": "https://github.com/zidhuship/silvex",
+        "stars": 593,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1510687439,
+        "full_name": "Abomination81/magic-scraper",
+        "html_url": "https://github.com/Abomination81/magic-scraper",
+        "stars": 557,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508202696,
+        "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "stars": 509,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1511604580,
+        "full_name": "truezardfadilah/gta6-vodka-port",
+        "html_url": "https://github.com/truezardfadilah/gta6-vodka-port",
+        "stars": 490,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1508191879,
+        "full_name": "owencherry/NemesIIS-Shield",
+        "html_url": "https://github.com/owencherry/NemesIIS-Shield",
+        "stars": 470,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
